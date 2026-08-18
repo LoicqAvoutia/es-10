@@ -1,0 +1,23 @@
+.clight{
+    background-color: white;
+    min-height: 90vh;
+    position: relative;
+}
+.cdark{
+    background-color: black;
+    min-height: 90vh;
+    position: relative;
+}
+.box{
+    margin: 10px;
+    position: absolute;
+    right: 30px;
+}
+.theme-white{
+    color: black;
+    margin: 3px;
+}
+.theme-black{
+    color: white;
+    margin: 3px;
+}

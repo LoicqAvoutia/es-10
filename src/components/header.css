@@ -1,0 +1,23 @@
+.light{
+    background-color: white;
+    height: 90px;
+    position: relative;
+}
+.dark{
+    background-color: black;
+    height: 90px;
+    position: relative;
+}
+.box{
+    margin: 10px;
+    position: absolute;
+    right: 30px;
+}
+.theme-white{
+    color: black;
+    margin: 3px;
+}
+.theme-black{
+    color: white;
+    margin: 3px;
+}
